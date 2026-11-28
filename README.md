@@ -6,7 +6,7 @@ I like working on projects where I can go beyond tutorials and actually build, e
 
 ## What I Work With
 
-- **Languages:** Python, Rust, C++, JavaScript, HTML, CSS
+- **Languages:** Python,JavaScript, HTML, CSS
 - **Data & ML:** NumPy, Pandas, XGBoost, time-series analysis, data preprocessing
 - **Backend & Apps:** Flask, FastAPI, PyQt6, REST APIs
 - **Systems & Tools:** Git, GitHub, multiprocessing, asynchronous programming, API integration
